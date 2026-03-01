@@ -1,26 +1,152 @@
 @import "tailwindcss";
 
-:root {
-  --background: #ffffff;
-  --foreground: #171717;
+/* ---- Theme CSS Variables ---- */
+
+[data-theme="wild-west"] {
+  --background: #1a1207;
+  --surface: #2a1f10;
+  --surface-hover: #3a2c18;
+  --primary: #d4a053;
+  --primary-hover: #e0b468;
+  --secondary: #8b5e34;
+  --accent: #c7442b;
+  --text-primary: #f5e6cc;
+  --text-secondary: #c4a77d;
+  --text-muted: #8a7356;
+  --border: #4a3820;
+  --success: #6b8e23;
+  --warning: #d4a053;
+  --danger: #c7442b;
+  --xp-bar: #d4a053;
+  --xp-bar-track: #3a2c18;
 }
 
+[data-theme="isekai"] {
+  --background: #0d0f1a;
+  --surface: #161933;
+  --surface-hover: #1e2244;
+  --primary: #7c5cbf;
+  --primary-hover: #9474d4;
+  --secondary: #3d5a99;
+  --accent: #e8b830;
+  --text-primary: #e8e4f0;
+  --text-secondary: #b0a8c8;
+  --text-muted: #6e6888;
+  --border: #2a2d50;
+  --success: #4caf50;
+  --warning: #e8b830;
+  --danger: #e05555;
+  --xp-bar: #7c5cbf;
+  --xp-bar-track: #2a2d50;
+}
+
+[data-theme="cyberpunk"] {
+  --background: #0a0a12;
+  --surface: #12121f;
+  --surface-hover: #1a1a2e;
+  --primary: #00f0ff;
+  --primary-hover: #33f5ff;
+  --secondary: #ff2d75;
+  --accent: #b026ff;
+  --text-primary: #e0e8ff;
+  --text-secondary: #8899bb;
+  --text-muted: #4a5577;
+  --border: #1e2040;
+  --success: #00ff88;
+  --warning: #ffaa00;
+  --danger: #ff2d75;
+  --xp-bar: #00f0ff;
+  --xp-bar-track: #1e2040;
+}
+
+[data-theme="minimal"] {
+  --background: #09090b;
+  --surface: #18181b;
+  --surface-hover: #27272a;
+  --primary: #a78bfa;
+  --primary-hover: #b9a0fc;
+  --secondary: #6366f1;
+  --accent: #22d3ee;
+  --text-primary: #fafafa;
+  --text-secondary: #a1a1aa;
+  --text-muted: #52525b;
+  --border: #27272a;
+  --success: #22c55e;
+  --warning: #eab308;
+  --danger: #ef4444;
+  --xp-bar: #a78bfa;
+  --xp-bar-track: #27272a;
+}
+
+/* Default to isekai */
+:root {
+  --background: #0d0f1a;
+  --surface: #161933;
+  --surface-hover: #1e2244;
+  --primary: #7c5cbf;
+  --primary-hover: #9474d4;
+  --secondary: #3d5a99;
+  --accent: #e8b830;
+  --text-primary: #e8e4f0;
+  --text-secondary: #b0a8c8;
+  --text-muted: #6e6888;
+  --border: #2a2d50;
+  --success: #4caf50;
+  --warning: #e8b830;
+  --danger: #e05555;
+  --xp-bar: #7c5cbf;
+  --xp-bar-track: #2a2d50;
+}
+
+/* ---- Tailwind Theme Tokens ---- */
+
 @theme inline {
-  --color-background: var(--background);
-  --color-foreground: var(--foreground);
+  --color-bg: var(--background);
+  --color-surface: var(--surface);
+  --color-surface-hover: var(--surface-hover);
+  --color-primary: var(--primary);
+  --color-primary-hover: var(--primary-hover);
+  --color-secondary: var(--secondary);
+  --color-accent: var(--accent);
+  --color-text-primary: var(--text-primary);
+  --color-text-secondary: var(--text-secondary);
+  --color-text-muted: var(--text-muted);
+  --color-border: var(--border);
+  --color-success: var(--success);
+  --color-warning: var(--warning);
+  --color-danger: var(--danger);
+  --color-xp-bar: var(--xp-bar);
+  --color-xp-bar-track: var(--xp-bar-track);
   --font-sans: var(--font-geist-sans);
   --font-mono: var(--font-geist-mono);
 }
 
-@media (prefers-color-scheme: dark) {
-  :root {
-    --background: #0a0a0a;
-    --foreground: #ededed;
-  }
-}
+/* ---- Base Styles ---- */
 
 body {
+  background: transparent;
+  color: var(--text-primary);
+  font-family: var(--font-geist-sans), Arial, Helvetica, sans-serif;
+}
+
+html {
   background: var(--background);
-  color: var(--foreground);
-  font-family: Arial, Helvetica, sans-serif;
+}
+
+/* Scrollbar styling */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--background);
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--border);
+  border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--text-muted);
 }

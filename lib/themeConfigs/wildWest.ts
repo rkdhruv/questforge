@@ -1,0 +1,38 @@
+import { ThemeConfig } from "@/types/theme";
+
+export const wildWestTheme: ThemeConfig = {
+  id: "wild-west",
+  name: "Wild West",
+  description: "Saddle up, partner. The frontier awaits.",
+  emoji: "🤠",
+  vocabulary: {
+    xp: "Gold",
+    level: "Rank",
+    quest: "Bounty",
+    dailyTask: "Daily Errand",
+    weeklyQuest: "Weekly Bounty",
+    bossQuest: "Showdown",
+    streak: "Trail Days",
+    hero: "Outlaw",
+    complete: "Round Up",
+    dashboard: "Saloon",
+  },
+  colors: {
+    background: "#1a1207",
+    surface: "#2a1f10",
+    surfaceHover: "#3a2c18",
+    primary: "#d4a053",
+    primaryHover: "#e0b468",
+    secondary: "#8b5e34",
+    accent: "#c7442b",
+    textPrimary: "#f5e6cc",
+    textSecondary: "#c4a77d",
+    textMuted: "#8a7356",
+    border: "#4a3820",
+    success: "#6b8e23",
+    warning: "#d4a053",
+    danger: "#c7442b",
+    xpBar: "#d4a053",
+    xpBarTrack: "#3a2c18",
+  },
+};

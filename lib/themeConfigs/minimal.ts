@@ -1,0 +1,38 @@
+import { ThemeConfig } from "@/types/theme";
+
+export const minimalTheme: ThemeConfig = {
+  id: "minimal",
+  name: "Minimal",
+  description: "Clean. Focused. No distractions.",
+  emoji: "✨",
+  vocabulary: {
+    xp: "Points",
+    level: "Tier",
+    quest: "Goal",
+    dailyTask: "Task",
+    weeklyQuest: "Weekly Goal",
+    bossQuest: "Milestone",
+    streak: "Streak",
+    hero: "Player",
+    complete: "Complete",
+    dashboard: "Dashboard",
+  },
+  colors: {
+    background: "#09090b",
+    surface: "#18181b",
+    surfaceHover: "#27272a",
+    primary: "#a78bfa",
+    primaryHover: "#b9a0fc",
+    secondary: "#6366f1",
+    accent: "#22d3ee",
+    textPrimary: "#fafafa",
+    textSecondary: "#a1a1aa",
+    textMuted: "#52525b",
+    border: "#27272a",
+    success: "#22c55e",
+    warning: "#eab308",
+    danger: "#ef4444",
+    xpBar: "#a78bfa",
+    xpBarTrack: "#27272a",
+  },
+};

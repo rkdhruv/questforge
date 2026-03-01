@@ -1,0 +1,38 @@
+import { ThemeConfig } from "@/types/theme";
+
+export const cyberpunkTheme: ThemeConfig = {
+  id: "cyberpunk",
+  name: "Cyberpunk",
+  description: "Jack in, runner. The net never sleeps.",
+  emoji: "🔮",
+  vocabulary: {
+    xp: "Data",
+    level: "Clearance",
+    quest: "Contract",
+    dailyTask: "Subroutine",
+    weeklyQuest: "Operation",
+    bossQuest: "Megacorp Hack",
+    streak: "Uptime",
+    hero: "Runner",
+    complete: "Execute",
+    dashboard: "Terminal",
+  },
+  colors: {
+    background: "#0a0a12",
+    surface: "#12121f",
+    surfaceHover: "#1a1a2e",
+    primary: "#00f0ff",
+    primaryHover: "#33f5ff",
+    secondary: "#ff2d75",
+    accent: "#b026ff",
+    textPrimary: "#e0e8ff",
+    textSecondary: "#8899bb",
+    textMuted: "#4a5577",
+    border: "#1e2040",
+    success: "#00ff88",
+    warning: "#ffaa00",
+    danger: "#ff2d75",
+    xpBar: "#00f0ff",
+    xpBarTrack: "#1e2040",
+  },
+};

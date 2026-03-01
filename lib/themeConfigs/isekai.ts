@@ -1,0 +1,38 @@
+import { ThemeConfig } from "@/types/theme";
+
+export const isekaiTheme: ThemeConfig = {
+  id: "isekai",
+  name: "Isekai Fantasy",
+  description: "You've been reborn in another world. Level up!",
+  emoji: "⚔️",
+  vocabulary: {
+    xp: "Mana",
+    level: "Level",
+    quest: "Quest",
+    dailyTask: "Daily Quest",
+    weeklyQuest: "Dungeon Raid",
+    bossQuest: "Boss Fight",
+    streak: "Combo",
+    hero: "Hero",
+    complete: "Vanquish",
+    dashboard: "Guild Hall",
+  },
+  colors: {
+    background: "#0d0f1a",
+    surface: "#161933",
+    surfaceHover: "#1e2244",
+    primary: "#7c5cbf",
+    primaryHover: "#9474d4",
+    secondary: "#3d5a99",
+    accent: "#e8b830",
+    textPrimary: "#e8e4f0",
+    textSecondary: "#b0a8c8",
+    textMuted: "#6e6888",
+    border: "#2a2d50",
+    success: "#4caf50",
+    warning: "#e8b830",
+    danger: "#e05555",
+    xpBar: "#7c5cbf",
+    xpBarTrack: "#2a2d50",
+  },
+};
